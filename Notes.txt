@@ -1,0 +1,160 @@
+Structure: 
+  public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello Nebiyu!");
+    }
+ } 
+
+  🟥  public class Main
+
+  Java requires all code to live inside a class.
+
+   What is a class?
+
+  A class is like a blueprint or container that holds code, methods, and data.
+
+   Why Main?
+
+  The class name must match the file name.
+
+   If your file is Main.java, your class must be Main.
+
+   What does public mean?
+
+   public = accessible by everything.
+ 
+
+  So:
+
+  👉 public class Main means:
+       “A class named Main that everyone can see.” 
+
+      
+      
+ 📜 public static void main(String[] args)
+
+     This is the heart of a Java program.
+
+    When you run Java, the JVM looks for the main method first.
+
+    Break it down:
+✔ public
+
+Means other parts of the program can call this method.
+
+✔ static
+
+Means this method belongs to the class itself, not an object.
+(You don't need to create an object to run it.)
+
+✔ void
+
+Return type = returns nothing.
+
+✔ main
+
+This is the exact method name Java looks for to start a program.
+
+✔ (String[] args)
+
+This lets you pass information from the terminal into the program.
+
+Even if you don’t use it, it must be there because Java requires it.
+
+👉 Long story:
+main is the entry point.
+Java starts your program here.
+
+What is the main method? (Explained like you're 6)
+
+Imagine a big house (your Java program).
+It has rooms, furniture, toys… a lot of things inside.
+
+But the question is:
+
+👉 How does someone get inside the house to start doing anything?
+
+They need a door.
+
+That door is:
+
+public static void main(String[] args)
+
+🟦 Why is it called the “front door”?
+
+Because when Java wants to start your program, it says:
+
+“Hmm… let me find the main door so I can enter the house.”
+
+It looks specifically for a door named main — not kitchen door, not bedroom door.
+Only main works.
+
+Without this main door, Java will say:
+
+“I can’t enter this house. No door here.”
+
+So the program won’t run. 
+
+🔍 Data types : Java uses data types to tell the computer what kind of data a variable can store. 
+
+
+Primitive Data Types: Simple, built-in types.
+
+8 types:
+
+📜Type	Stores
+
+byte	Small integers (-128 to 127)
+short	Medium integers
+int	Whole numbers
+long	Large numbers
+float	Decimal numbers (small)
+double	Decimal numbers (large)
+char	Single character
+boolean	True or false 
+
+Non-Primitive Data Types: More complex types.
+
+Can store objects, strings, arrays.
+
+Examples:
+
+String name = "Nebiyu";
+int[] numbers = {1, 2, 3};
+Scanner input = new Scanner(System.in);
+
+Type Conversion in Java
+
+Java can convert one data type into another. There are two main ways:
+
+1. Implicit Conversion (Type Casting)
+
+Also called widening conversion.
+
+Java automatically converts a smaller type into a bigger type.
+
+No data loss occurs.
+
+Example:
+
+int num = 10;
+double bigNum = num; // int → double (automatic)
+
+
+Here, int is automatically converted to double.
+
+2. Explicit Conversion (Type Casting)
+
+Also called narrowing conversion.
+
+You manually convert a bigger type into a smaller type.
+
+There may be data loss, so you must tell Java explicitly.
+
+Example:
+
+double bigNum = 9.78;
+int num = (int) bigNum; // double → int (manual)
+
+
+Here, Java converts 9.78 to 9 (fraction is lost). 
